@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.dashboard-container {
+    background-color: #ffffff;
+    max-width: 900px; /* Diperlebar sedikit untuk 3 kartu */
+    width: 100%;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+    color: #1e293b;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.dashboard-header p { color: #64748b; font-size: 16px; }
+
+/* Grid Kartu */
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-blue { background-color: #f0f9ff; border: 1px solid #e0f2fe; }
+.card-green { background-color: #f0fdf4; border: 1px solid #dcfce7; }
+.card-purple { background-color: #f5f3ff; border: 1px solid #ede9fe; } /* Kartu Baru */
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.card-blue .card-icon { background-color: #e0f2fe; color: #0284c7; }
+.card-green .card-icon { background-color: #dcfce7; color: #16a34a; }
+.card-purple .card-icon { background-color: #ede9fe; color: #7c3aed; } /* Warna Ikon Baru */
+
+.card-icon svg { width: 28px !important; height: 28px !important; }
+
+.card-info h3 {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1e293b;
+}
+
+/* Tabel Mini Antrean */
+.mini-queue {
+    margin-bottom: 40px;
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.mini-queue h3 {
+    font-size: 18px;
+    color: #1e293b;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.table-responsive { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #e2e8f0;
+}
+
+th, td {
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-weight: 800;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tr:last-child td { border-bottom: none; }
+tr:hover td { background-color: #f8fafc; }
+
+.badge-time {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+/* Tombol */
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary { background-color: #60B5EF; color: white; }
+.btn-primary:hover { background-color: #4ba4e3; transform: translateY(-2px); }
+
+.btn-secondary { background-color: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+.btn-secondary:hover { background-color: #e2e8f0; transform: translateY(-2px); }
+
+.btn-danger { background-color: #fee2e2; color: #ef4444; }
+.btn-danger:hover { background-color: #fca5a5; transform: translateY(-2px); }

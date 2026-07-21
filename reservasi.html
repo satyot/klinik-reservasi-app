@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Reservasi | Omah Bayi</title>
+    <!-- Memanggil Font Modern (Nunito) -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Gambar / Logo -->
+        <div class="header-image">
+            <img src="logo.png" alt="Omah Bayi Logo">
+        </div>
+        
+        <!-- Form reservasi -->
+        <div class="form-container">
+            <div class="form-title">
+                <h2>Buat Reservasi</h2>
+                <p>Silakan isi data untuk menjadwalkan kedatangan.</p>
+            </div>
+
+            <form action="reservasi.php" method="post">
+                <div class="input-group">
+                    <label for="baby_name">Nama Bayi</label>
+                    <input type="text" id="baby_name" name="baby_name" placeholder="Masukkan nama lengkap bayi" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="baby_age">Usia Bayi (Bulan)</label>
+                    <input type="number" id="baby_age" name="baby_age" placeholder="Contoh: 6" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="phone_number">No. Whatsapp</label>
+                    <input type="tel" id="phone_number" name="phone_number" placeholder="08xxxxxxxxxx" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="treatment">Pilihan Treatment</label>
+                    <select id="treatment" name="treatment" required>
+                        <option value="" disabled selected>-- Pilih Treatment --</option>
+                        <option value="1">Full Package - Rp. 200.000</option>
+                        <option value="2">Baby Massage (0-12 Bulan) - Rp. 110.000</option>
+                        <option value="3">Kids Massage (12 Bulan Keatas) - Rp. 130.000</option>
+                        <option value="4">Baby Massage Pediatric - Rp. 130.000</option>
+                        <option value="5">Kids Massage Pediatric - Rp. 150.000</option>
+                        <option value="6">Baby Swim & Gym - Rp. 150.000</option>
+                        <option value="7">NewBorn Haircut & Baby Wash - Rp. 75.000</option>
+                        <option value="8">Healthy Manicure & Pedicure - Rp. 35.000</option>
+                    </select>
+                </div>
+
+                <div class="row-group">
+                    <div class="input-group half">
+                        <label for="appointment_date">Tanggal</label>
+                        <input type="date" id="appointment_date" name="appointment_date" required onchange="updateTimeSlots()">
+                    </div>
+
+                    <div class="input-group half">
+                        <label for="appointment_time">Jam</label>
+                        <select id="appointment_time" name="appointment_time" required>
+                            <option value="" disabled selected>Pilih Tanggal Dulu</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Konfirmasi Reservasi</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script Logika Jam (Tidak Diubah) -->
+    <script>
+        function updateTimeSlots() {
+            const appointmentDate = new Date(document.getElementById("appointment_date").value);
+            const appointmentTimeSelect = document.getElementById("appointment_time");
+
+            appointmentTimeSelect.innerHTML = '';
+
+            const dayOfWeek = appointmentDate.getUTCDay();
+            let startTime, endTime;
+
+            if (dayOfWeek === 6 || dayOfWeek === 0) {
+                startTime = 8;
+                endTime = 17;
+            } else {
+                startTime = 8;
+                endTime = 20;
+            }
+
+            for (let hour = startTime; hour < endTime; hour++) {
+                for (let minute = 0; minute < 60; minute += 30) {
+                    const formattedTime = ('0' + hour).slice(-2) + ':' + ('0' + minute).slice(-2);
+                    const option = new Option(formattedTime, formattedTime);
+                    appointmentTimeSelect.add(option);
+                }
+            }
+
+            const lastOption = new Option(endTime + ':00', endTime + ':00');
+            appointmentTimeSelect.add(lastOption);
+        }
+    </script>
+</body>
+</html>

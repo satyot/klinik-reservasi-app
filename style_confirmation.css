@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-image: url('background_res.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Nunito', sans-serif;
+    color: #334155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.confirmation-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.confirmation-card {
+    background: rgba(255, 255, 255, 0.98);
+    padding: 50px 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* KUNCI UKURAN ICON SVG DISINI */
+.success-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #e0f2fe 0%, #60B5EF 100%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 25px auto;
+    box-shadow: 0 10px 20px rgba(96, 181, 239, 0.3);
+}
+
+.success-icon svg {
+    width: 40px !important;
+    height: 40px !important;
+    color: white;
+}
+
+.confirmation-card h2 {
+    color: #1e293b;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.confirmation-card p {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.btn-primary {
+    display: inline-block;
+    width: 100%;
+    padding: 16px;
+    background-color: #60B5EF;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 12px;
+    font-size: 16px;
+    box-shadow: 0 8px 20px rgba(96, 181, 239, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #4ba4e3;
+    transform: translateY(-3px);
+}

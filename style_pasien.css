@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.header-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header-title h2 {
+    color: #1e293b;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+/* Area Filter & Pencarian */
+.top-controls, .filter-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.search-form, .filter form {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    gap: 15px;
+}
+
+.filter label { font-weight: 700; font-size: 14px; }
+
+input[type="text"], input[type="date"] {
+    flex-grow: 1;
+    padding: 12px 16px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background-color: #ffffff;
+    outline: none;
+    transition: all 0.3s;
+}
+
+input[type="text"]:focus, input[type="date"]:focus {
+    border-color: #60B5EF;
+    box-shadow: 0 0 0 4px rgba(96, 181, 239, 0.15);
+}
+
+.btn-search, .btn-filter {
+    padding: 12px 24px;
+    background-color: #60B5EF;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.btn-search:hover, .btn-filter:hover { background-color: #4ba4e3; }
+
+.btn-clear {
+    padding: 12px 24px;
+    background-color: #ffffff;
+    color: #475569;
+    text-decoration: none;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-weight: 800;
+}
+
+/* DESAIN TABEL MODERN */
+.table-responsive { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Mengganti separate agar tidak ada garis double */
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #e2e8f0; /* Pengganti border luar */
+}
+
+th, td {
+    padding: 18px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-weight: 800;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tr:last-child td { border-bottom: none; }
+tr:hover td { background-color: #f8fafc; }
+
+td select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    color: #334155;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+}
+
+/* Tombol Hapus dalam Tabel */
+.btn-delete {
+    display: inline-block;
+    color: #ef4444;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: #fee2e2;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background-color: #fca5a5;
+    color: #991b1b;
+}
+
+.back-button { margin-top: 35px; }
+
+.back-button a {
+    text-decoration: none;
+    padding: 14px 28px;
+    background-color: #f1f5f9;
+    color: #475569;
+    border-radius: 12px;
+    font-weight: 800;
+    transition: 0.3s;
+    display: inline-block;
+}
+.back-button a:hover { background-color: #e2e8f0; color: #1e293b; }

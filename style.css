@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+/* GLOBAL RESET - Sangat penting agar layout tidak tumpah */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Nunito', sans-serif;
+    color: #334155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px; /* Diperlebar agar tidak sempit seperti di gambar */
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.header-image {
+    text-align: center;
+    padding: 30px 20px 10px 20px;
+}
+
+.header-image img {
+    width: 160px;
+}
+
+.form-container {
+    padding: 20px 40px 40px 40px;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-title h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.form-title p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.row-group {
+    display: flex;
+    gap: 15px;
+}
+
+.row-group .half {
+    width: 50%;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #475569;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-family: 'Nunito', sans-serif;
+    color: #1e293b;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #60B5EF;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(96, 181, 239, 0.15);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 15px;
+    background-color: #60B5EF;
+    color: white;
+    font-weight: 800;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(96, 181, 239, 0.3);
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #4ba4e3;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(96, 181, 239, 0.4);
+}
