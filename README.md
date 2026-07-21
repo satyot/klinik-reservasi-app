@@ -1,6 +1,6 @@
-# Sistem Informasi Operasional Omah Bayi Baby Spa
+# Sistem Informasi Operasional Klinik Baby Spa
 
-Sebuah sistem informasi berbasis web (*Full-Stack*) yang dikembangkan untuk mendigitalisasi proses reservasi pasien dan mempermudah manajemen operasional harian bagi bidan di klinik Omah Bayi Baby Spa.
+Sebuah sistem informasi berbasis web (*Full-Stack*) yang dikembangkan untuk mendigitalisasi proses reservasi pasien dan mempermudah manajemen operasional harian bagi bidan di klinik Baby Spa.
 
 ## Fitur Utama
 * **Form Reservasi Pasien:** Antarmuka responsif bagi pasien untuk memesan layanan dengan logika pembatasan jam operasional akhir pekan dan hari kerja.
